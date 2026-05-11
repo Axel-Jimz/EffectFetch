@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>useEffect Fetch - Social Card Hook</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="phone-screen">
+    <div class="widget-container">
+        
+        <div class="hook-card" id="hookCard">
+            <span class="hook-badge">useEffect</span>
+            
+            <div class="card-title">
+                <i class="fa-solid fa-cloud-arrow-down fa-icon"></i>
+                <span>EffectFetch</span>
+            </div>
+            
+            <div class="state-container">
+                <div class="loading-state" id="loadingState">
+                    <span class="loader"></span>
+                    <span class="loading-text">Cargando perfil...</span>
+                </div>
+                
+                <div class="loaded-state" id="loadedState">
+                    <div class="profile-card" id="profileCard">
+                        <div class="profile-header">
+                            <div class="avatar" id="avatar">LG</div>
+                            <div class="profile-info">
+                                <div class="profile-name" id="profileName">Leanne Graham</div>
+                                <div class="profile-handle" id="profileHandle">@leanne_gr</div>
+                            </div>
+                        </div>
+                        
+                        <p class="profile-bio" id="profileBio">
+                            Frontend enthusiast • React & UI/UX • Caracas, VE
+                        </p>
+                        
+                        <div class="profile-meta">
+                            <div class="meta-item">
+                                <span class="meta-value">142</span>
+                                <span class="meta-label">Posts</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-value">2.4k</span>
+                                <span class="meta-label">Followers</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-value">389</span>
+                                <span class="meta-label">Following</span>
+                            </div>
+                        </div>
+                        
+                        <div class="profile-actions">
+                            <button class="btn btn-primary">Follow</button>
+                            <button class="btn btn-secondary">Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="deps-line">
+                <i class="fa-solid fa-bolt fa-icon"></i>
+                <span>[ ]</span> • ejecuta solo al montar
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
